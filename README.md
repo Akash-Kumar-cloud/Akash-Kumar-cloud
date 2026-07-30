@@ -10,11 +10,19 @@ I build modern web applications, automation systems, and SaaS products using Rea
 
 ## Frontend
 
-* React
+* ReactJS
+* React Native
 * JavaScript
 * HTML
 * CSS
 * Responsive Design
+
+## Backend & DB
+* NodeJS
+* ExpressJS
+* MongoDB
+
+
 
 ## Tools & Technologies
 
